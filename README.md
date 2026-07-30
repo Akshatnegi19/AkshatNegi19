@@ -183,7 +183,8 @@ A production-ready MERN application that enables users to:
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AkshatNegi19&theme=tokyonight&hide_border=true"/>
+<!-- Updated Streak Stats with local UTC offset and reduced cache time -->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=AkshatNegi19&theme=tokyonight&hide_border=true&utcOffset=5.5&cache_seconds=1800"/>
 
 </div>
 
@@ -208,5 +209,3 @@ A production-ready MERN application that enables users to:
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AkshatNegi19&theme=tokyonight&utcOffset=5.5"/>
 
 </div>
-
----
